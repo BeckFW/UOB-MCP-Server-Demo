@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "test-server": {
+      "command": "<PATH_TO_MCP>\\.venv\\Scripts\\python.exe",
+      "args": [
+        "<PATH_TO_MCP>\\server.py"
+      ]
+    }
+  }
+}
